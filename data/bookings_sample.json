@@ -1,0 +1,146 @@
+[
+ {
+  "guest": "giovanna gaburri",
+  "phone": 3478449423.0,
+  "checkin": "2026-07-07T00:00:00",
+  "checkout": "2026-07-17T00:00:00",
+  "house": "SAMBURU",
+  "guests": 2.0,
+  "deposit_eur": "445,44"
+ },
+ {
+  "guest": "camilla cogo",
+  "phone": 3496568517.0,
+  "checkin": "2026-07-13T00:00:00",
+  "checkout": "2026-07-17T00:00:00",
+  "house": "MASAI MARA",
+  "guests": 4.0,
+  "deposit_eur": "327,6"
+ },
+ {
+  "guest": "greta castellano",
+  "phone": 3928326202.0,
+  "checkin": "2026-07-09T00:00:00",
+  "checkout": "2026-07-16T00:00:00",
+  "house": "NAKURU",
+  "guests": 2.0,
+  "deposit_eur": "311,75"
+ },
+ {
+  "guest": "filippo piazzoli",
+  "phone": 3297257766.0,
+  "checkin": "2026-07-16T00:00:00",
+  "checkout": "2026-07-23T00:00:00",
+  "house": "NAKURU",
+  "guests": 4.0,
+  "deposit_eur": "596,53"
+ },
+ {
+  "guest": "greta chilese",
+  "phone": 3420348898.0,
+  "checkin": "2026-07-17T00:00:00",
+  "checkout": "2026-07-26T00:00:00",
+  "house": "SAMBURU",
+  "guests": 2.0,
+  "deposit_eur": "402,81"
+ },
+ {
+  "guest": "federica gioe",
+  "phone": 3282949107.0,
+  "checkin": "2026-07-29T00:00:00",
+  "checkout": "2026-08-07T00:00:00",
+  "house": "SAMBURU",
+  "guests": 2.0,
+  "deposit_eur": 404.0
+ },
+ {
+  "guest": "debora alborali",
+  "phone": 3383327115.0,
+  "checkin": "2026-08-05T00:00:00",
+  "checkout": "2026-08-15T00:00:00",
+  "house": "NAIVASHA",
+  "guests": 2.0,
+  "deposit_eur": 450.0
+ },
+ {
+  "guest": "elisa fregnani",
+  "phone": 3282143708.0,
+  "checkin": "2026-08-06T00:00:00",
+  "checkout": "2026-08-13T00:00:00",
+  "house": "NAKURU",
+  "guests": 3.0,
+  "deposit_eur": "456,75"
+ },
+ {
+  "guest": "enrico barbarella",
+  "phone": 3208175527.0,
+  "checkin": "2026-08-06T00:00:00",
+  "checkout": "2026-08-19T00:00:00",
+  "house": "MASAI MARA",
+  "guests": 2.0,
+  "deposit_eur": "622,05"
+ },
+ {
+  "guest": "veronica fonti",
+  "phone": 3404166332.0,
+  "checkin": "2026-08-07T00:00:00",
+  "checkout": "2026-08-17T00:00:00",
+  "house": "SAMBURU",
+  "guests": 2.0,
+  "deposit_eur": "449,5"
+ },
+ {
+  "guest": "simona manenti",
+  "phone": 3357408137.0,
+  "checkin": "2026-08-08T00:00:00",
+  "checkout": "2026-08-14T00:00:00",
+  "house": "NKUTUNI",
+  "guests": 2.0,
+  "deposit_eur": "287,1"
+ },
+ {
+  "guest": "laura loiacono",
+  "phone": 3284446685.0,
+  "checkin": "2026-08-12T00:00:00",
+  "checkout": "2026-08-21T00:00:00",
+  "house": "AMBOSELI",
+  "guests": 4.0,
+  "deposit_eur": "769,95"
+ },
+ {
+  "guest": "carolina coveri",
+  "phone": 3492913694.0,
+  "checkin": "2026-08-21T00:00:00",
+  "checkout": "2026-08-27T00:00:00",
+  "house": "NAKURU",
+  "guests": 2.0,
+  "deposit_eur": 270.0
+ },
+ {
+  "guest": "tania ferrari",
+  "phone": 3209355949.0,
+  "checkin": "2026-08-17T00:00:00",
+  "checkout": "2026-08-28T00:00:00",
+  "house": "NAIVASHA",
+  "guests": 2.0,
+  "deposit_eur": 495.0
+ },
+ {
+  "guest": "maria gerace",
+  "phone": 3284876299.0,
+  "checkin": "2026-08-23T00:00:00",
+  "checkout": "2026-08-27T00:00:00",
+  "house": "SAMBURU",
+  "guests": 2.0,
+  "deposit_eur": "179,8"
+ },
+ {
+  "guest": "giulio biato",
+  "phone": 3480462254.0,
+  "checkin": "2026-09-01T00:00:00",
+  "checkout": "2026-09-07T00:00:00",
+  "house": "MASAI MARA",
+  "guests": 4.0,
+  "deposit_eur": 530.0
+ }
+]

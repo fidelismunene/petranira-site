@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Petranira Earth &amp; Wild Expeditions</title>
+<meta name="description" content="Safaris, mineral expeditions, lodgings and airport transfers across Kenya and Africa. Petranira Earth & Wild Expeditions, Kenya.">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap bar">
+    <a class="brand" href="#home"><span class="logo">&#9906;</span> Petranira <em>Earth &amp; Wild Expeditions</em></a>
+    <nav>
+      <a href="#safaris">Safaris</a>
+      <a href="#destinations">Destinations</a>
+      <a href="#minerals">Minerals</a>
+      <a href="#booking">Book</a>
+      <a href="#payments">Payments</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section id="home" class="hero">
+  <div class="wrap">
+    <h1>Wild Africa. Real Earth.</h1>
+    <p>Safaris in Kenya and across Africa. Trips to the mines our minerals come from. Lodgings, camps and airport transfers booked for you, end to end.</p>
+    <p class="cta-row">
+      <a class="btn primary" href="#booking">Plan my trip</a>
+      <a class="btn ghost" href="#safaris">See safari packages</a>
+    </p>
+  </div>
+</section>
+
+<section id="safaris" class="wrap">
+  <h2>Safari packages</h2>
+  <p class="muted">Group prices per person in EUR. Children pay the kids' rate. Private safaris and other group sizes are quoted on request.</p>
+  <div id="safari-grid" class="cards"></div>
+</section>
+
+<section id="destinations" class="wrap">
+  <h2>Destinations</h2>
+  <p class="muted">Parks, geological sites and mineral belts we run trips to. More are added as we scout them.</p>
+  <div id="dest-grid" class="cards"></div>
+</section>
+
+<section id="minerals" class="alt">
+  <div class="wrap">
+    <h2>Minerals catalogue</h2>
+    <p>We sell rough and cut stones with documented origin. Every sale can be paired with an expedition to the mine it came from.</p>
+    <table id="mineral-table" class="tbl">
+      <thead><tr><th>Mineral</th><th>Origin</th><th class="num">EUR / kg</th><th>Notes</th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <p class="muted">Prices are indicative. Confirm the live quote with the manager before purchase.</p>
+  </div>
+</section>
+
+<section id="booking" class="wrap">
+  <h2>Book or ask</h2>
+  <p>Fill this in. The assistant answers instantly; the manager confirms lodgings near your destination and sends a calendar invite.</p>
+  <form id="booking-form" class="form">
+    <label>Name <input name="name" required></label>
+    <label>Email <input name="email" type="email" required></label>
+    <label>Phone / WhatsApp <input name="phone"></label>
+    <label>Destination or safari <input name="interest" placeholder="e.g. 4GG 3 nights Twiga, Masai Mara"></label>
+    <label>Arrival date <input name="arrival" type="date"></label>
+    <label>Departure date <input name="departure" type="date"></label>
+    <label>Adults <input name="adults" type="number" min="1" value="2"></label>
+    <label>Children and ages <input name="kids" placeholder="1 child, 7 yrs"></label>
+    <label>Notes <textarea name="notes" placeholder="Lodging preference, airport, transfers, minerals of interest..."></textarea></label>
+    <label class="check"><input type="checkbox" name="savepref" checked> Remember my preferences on this device</label>
+    <button class="btn primary" type="submit">Send request</button>
+    <p id="form-status" class="muted"></p>
+  </form>
+</section>
+
+<section id="assistant" class="alt">
+  <div class="wrap">
+    <h2>Ask Petranira</h2>
+    <p>Trained on ten years of real visitor questions and our answers. Ask about safaris, lodgings, deposits, seasons or what to pack.</p>
+    <div class="chat">
+      <div id="chat-log" class="chat-log"></div>
+      <form id="chat-form" class="chat-row">
+        <input id="chat-input" placeholder="Type your question..." autocomplete="off">
+        <button class="btn primary" type="submit">Ask</button>
+      </form>
+    </div>
+    <p class="muted">The live assistant is being connected to email and WhatsApp; meanwhile it answers here and by contact form.</p>
+  </div>
+</section>
+
+<section id="payments" class="wrap">
+  <h2>Payments</h2>
+  <p>Pay deposits and balances your way:</p>
+  <ul class="pay">
+    <li><strong>Card</strong> - secure checkout (Stripe link coming with account approval).</li>
+    <li><strong>PayPal</strong> - to petraniraexpeditions@gmail.com.</li>
+    <li><strong>Western Union</strong> - receiver details sent with your booking confirmation.</li>
+    <li><strong>Bank wire</strong> - IBAN sent with your booking confirmation.</li>
+  </ul>
+  <p class="muted">Deposits hold your safari seat; balances can be paid in EUR cash on arrival.</p>
+</section>
+
+<section id="contact" class="alt">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <address>
+      <strong>Petranira Earth &amp; Wild Expeditions</strong><br>
+      Main offices: Kenya, Africa<br>
+      Email: petraniraexpeditions@gmail.com<br>
+      Phone / WhatsApp: +254 794 652 858<br>
+      Web: petraniraexpeditions.com
+    </address>
+    <p class="social">
+      <a href="https://instagram.com/petraniraexpeditions">Instagram</a>
+      <a href="https://x.com/petranira">X</a>
+      <a href="https://tiktok.com/@petraniraexpeditions">TikTok</a>
+      <a href="https://facebook.com/Petraniraexpeditions">Facebook</a>
+    </p>
+  </div>
+</section>
+
+<footer class="foot wrap">
+  <p>Petranira Earth &amp; Wild Expeditions. Safaris, minerals and expeditions from Kenya to all of Africa.</p>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

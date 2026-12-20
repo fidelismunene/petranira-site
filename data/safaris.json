@@ -1,0 +1,98 @@
+[
+ {
+  "name": "2 GG 1 NOTTE EXPERIENCE",
+  "parks": "TSAVO EST",
+  "price_pp_4": 450.0,
+  "price_pp_6": 350.0,
+  "price_kid": null,
+  "extras": "40€ p/p Sentrim tari - Manyatta"
+ },
+ {
+  "name": "3 GG 2 NOTTI INSIDE",
+  "parks": "TSAVO E AMBOSELI",
+  "price_pp_4": 800.0,
+  "price_pp_6": 650.0,
+  "price_kid": null,
+  "extras": "8 persone 600€"
+ },
+ {
+  "name": "3 GG 2 NOTTI NALA",
+  "parks": "TSAVO E TAITA",
+  "price_pp_4": 800.0,
+  "price_pp_6": 650.0,
+  "price_kid": null,
+  "extras": "100€ p/p Sarova -45€ safari notturno"
+ },
+ {
+  "name": "4GG 3 NOTTI TWIGA",
+  "parks": "TSAVO, TAITA, AMBO",
+  "price_pp_4": 1100.0,
+  "price_pp_6": 950.0,
+  "price_kid": "meta prezzo",
+  "extras": "Si può partire da Nairobi e finire a Watamu"
+ },
+ {
+  "name": "4GG 3 NOTTI SIMBA/TIMON",
+  "parks": "TSAVO EST, OVEST AMBOSELI",
+  "price_pp_4": 1300.0,
+  "price_pp_6": 1100.0,
+  "price_kid": null,
+  "extras": null
+ },
+ {
+  "name": "4GG 3 NOTTI TUMBILI ?",
+  "parks": "MASAI MARA, NAKURU",
+  "price_pp_4": 1400.0,
+  "price_pp_6": 1200.0,
+  "price_kid": null,
+  "extras": null
+ },
+ {
+  "name": "5 GG 4 NOTTI RAFIKI",
+  "parks": "EST, TAITA, OVEST, AMBOSELI",
+  "price_pp_4": 1200.0,
+  "price_pp_6": 1000.0,
+  "price_kid": null,
+  "extras": "Si può partire da Nairobi e finire a Watamu"
+ },
+ {
+  "name": "5GG 4 NOTTI MASAI MARA",
+  "parks": "2 NOTTI MASAI MARA, 1 NAKURU, 1 AMBOSELI",
+  "price_pp_4": 1600.0,
+  "price_pp_6": 1400.0,
+  "price_kid": null,
+  "extras": null
+ },
+ {
+  "name": "6 GG 5 NOTTI TEMBO",
+  "parks": "MARA, NAKURU, AMBOSELI, TSAVO EST O TAITA",
+  "price_pp_4": 1850.0,
+  "price_pp_6": 1650.0,
+  "price_kid": null,
+  "extras": null
+ },
+ {
+  "name": "7 GG 6 NOTTI SARABI",
+  "parks": "MARA, NAKURU, AMBOSELI, EST, OVEST",
+  "price_pp_4": 2100.0,
+  "price_pp_6": 1900.0,
+  "price_kid": null,
+  "extras": null
+ },
+ {
+  "name": "8 GG 7 NOTTI MUFASA",
+  "parks": "MARA, NAKURU, AMBOSELI, EST, OVEST, TAITA",
+  "price_pp_4": 3100.0,
+  "price_pp_6": 2900.0,
+  "price_kid": null,
+  "extras": null
+ },
+ {
+  "name": "3 GG 2 NOTTI ZAZU",
+  "parks": "MASAI MARA",
+  "price_pp_4": 1100.0,
+  "price_pp_6": 900.0,
+  "price_kid": null,
+  "extras": null
+ }
+]
