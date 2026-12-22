@@ -53,8 +53,16 @@ fetch('/book', { method: 'POST', headers: { 'content-type': 'application/json' }
 - PayPal: payment buttons or paypal.me link for deposits.
 - Western Union / wire: details live in the FAQ reply templates (`data/faq.json`) and are sent per-booking by the agent.
 
-## 6. Optional: AI agent backend
-A Cloudflare Worker (or the same Pages project with a second function) can host the assistant
-endpoint: it reads `data/faq.json` + `data/safaris.json` as grounding and calls your chosen
-LLM API. `assets/app.js` already works offline against the same files, so the widget works
-before that endpoint exists.
+## 6. AI model key (assistant quality)
+The chat widget calls `/api/chat`, a Pages Function (`functions/api/chat.js`) that answers with
+a real model. Give it a key in the Pages project: Settings -> Environment variables ->
+Production and Preview:
+
+- `GEMINI_API_KEY` - from https://aistudio.google.com/app/apikey (preferred, free tier available)
+- or `OPENAI_API_KEY` - from https://platform.openai.com/api-keys (fallback)
+- optional `GEMINI_MODEL` (default `gemini-2.0-flash`) and `OPENAI_MODEL` (default `gpt-4o-mini`)
+
+Redeploy after saving. The function grounds every answer in `data/safaris.json`,
+`data/destinations.json`, `data/minerals.json` and `data/faq_en.json`, replies in English and
+refuses to quote a price that is not in the catalogue. Until a key exists the site answers from
+the English FAQ set, so the widget works before the key is added.

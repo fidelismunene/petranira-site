@@ -1,20 +1,27 @@
 /* Petranira Earth & Wild Expeditions - site logic.
-   Renders safari packages, destinations and the minerals catalogue from /data JSON,
-   runs a FAQ assistant grounded in data/faq.json, and captures booking leads. */
+   Renders safari packages, destinations and the minerals catalogue (with photos)
+   from /data JSON, runs an assistant backed by the /api/chat function
+   (Gemini, or OpenAI, with an English offline fallback), and captures leads. */
 const load = (p) => fetch(p).then(r => r.ok ? r.json() : Promise.reject(p));
 
 function money(v){ return v == null ? 'on request' : `EUR ${Number(v).toLocaleString('en')} pp`; }
+function kid(v){ return v == null ? 'on request' : (typeof v === 'number' ? `EUR ${Number(v).toLocaleString('en')} pp` : v); }
+function cardImg(src, alt){
+  if (!src) return '';
+  return `<img class="card-img" src="${src}" alt="${alt}" loading="lazy" onerror="this.remove()">`;
+}
 
 function renderSafaris(list){
   const grid = document.getElementById('safari-grid');
   grid.innerHTML = list.map(p => `
     <article class="card">
+      ${cardImg(p.image, p.name)}
       <span class="tag">safari</span>
       <h3>${p.name}</h3>
       <p class="parks">${p.parks}</p>
       <p class="price">${money(p.price_pp_4)} <small>group of 4</small></p>
       <p class="price">${money(p.price_pp_6)} <small>group of 6</small></p>
-      <p class="price"><small>child</small> ${money(p.price_kid)}</p>
+      <p class="price"><small>child</small> ${kid(p.price_kid)}</p>
       ${p.extras ? `<p class="muted">${p.extras}</p>` : ''}
     </article>`).join('');
 }
@@ -23,6 +30,7 @@ function renderDestinations(list){
   const grid = document.getElementById('dest-grid');
   grid.innerHTML = list.map(d => `
     <article class="card">
+      ${cardImg(d.image, d.name)}
       <span class="tag">${d.type}</span>
       <h3>${d.name}</h3>
       <p>${d.blurb}</p>
@@ -33,13 +41,14 @@ function renderDestinations(list){
 function renderMinerals(cat){
   const tb = document.querySelector('#mineral-table tbody');
   tb.innerHTML = cat.items.map(m => `
-    <tr><td>${m.name}</td><td>${m.origin}</td>
+    <tr><td class="mcell">${m.image ? `<img class="mini" src="${m.image}" alt="${m.name}" loading="lazy" onerror="this.remove()">` : ''}<span>${m.name}</span></td><td>${m.origin}</td>
     <td class="num">${m.price_per_kg == null ? 'quoted' : cat.currency + ' ' + Number(m.price_per_kg).toLocaleString('en')}</td>
     <td class="muted">${m.unit_note || 'rough material'}</td></tr>`).join('');
 }
 
-/* ---- FAQ assistant (retrieval over the trained answer set) ---- */
+/* ---- Assistant: /api/chat (Gemini or OpenAI) with an English offline fallback ---- */
 let FAQ = [];
+const FALLBACK_EN = "I can help with safaris, prices, lodgings, deposits, seasons, minerals and packing. For anything outside that, leave your details in the Book section and the manager will reply by email or WhatsApp within 24 hours.";
 const log = () => document.getElementById('chat-log');
 function say(who, text){
   const div = document.createElement('div');
@@ -48,7 +57,7 @@ function say(who, text){
   log().appendChild(div);
   log().scrollTop = log().scrollHeight;
 }
-function answer(q){
+function answerOffline(q){
   const words = q.toLowerCase().split(/\W+/).filter(w => w.length > 2);
   let best = null, bestScore = 0;
   for (const f of FAQ){
@@ -56,17 +65,34 @@ function answer(q){
     const score = words.reduce((s, w) => s + (hay.includes(w) ? 1 : 0), 0);
     if (score > bestScore){ bestScore = score; best = f; }
   }
-  if (!best || bestScore < 1){
-    return "Jambo! I can help with safaris, prices, lodgings, deposits, seasons and packing. For anything else, leave your details in the Book section and the manager will reply by email or WhatsApp.";
-  }
-  return best.a;
+  return (best && bestScore >= 1) ? best.a : FALLBACK_EN;
 }
-document.getElementById('chat-form').addEventListener('submit', e => {
+async function ask(question){
+  try{
+    const res = await fetch('/api/chat', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ question })
+    });
+    if (!res.ok) throw new Error('bad status');
+    const data = await res.json();
+    if (data && data.answer) return data.answer;
+    throw new Error('no answer');
+  }catch(_){
+    return answerOffline(question);   // static hosting or missing model key
+  }
+}
+document.getElementById('chat-form').addEventListener('submit', async e => {
   e.preventDefault();
   const input = document.getElementById('chat-input');
   const q = input.value.trim(); if (!q) return;
   say('user', q); input.value = '';
-  setTimeout(() => say('bot', answer(q)), 250);
+  const holder = document.createElement('div');
+  holder.className = 'msg bot muted'; holder.textContent = 'Thinking...';
+  log().appendChild(holder); log().scrollTop = log().scrollHeight;
+  const a = await ask(q);
+  holder.remove();
+  say('bot', a);
 });
 
 /* ---- Booking lead capture ----
@@ -94,12 +120,12 @@ document.getElementById('booking-form').addEventListener('submit', e => {
 
 /* ---- boot ---- */
 (async () => {
-  say('bot', 'Jambo! Welcome to Petranira Earth & Wild Expeditions. Ask me anything about our safaris, minerals, trips or bookings.');
+  say('bot', 'Hello! Welcome to Petranira Earth & Wild Expeditions. Ask me anything about our safaris, minerals, mine expeditions, lodgings or bookings.');
   const [saf, dest, min] = await Promise.all([
     load('data/safaris.json').catch(() => []),
     load('data/destinations.json').catch(() => []),
     load('data/minerals.json').catch(() => ({items: []}))
   ]);
   renderSafaris(saf); renderDestinations(dest); renderMinerals(min);
-  FAQ = await load('data/faq.json').catch(() => []);
+  FAQ = await load('data/faq_en.json').catch(() => []);
 })();

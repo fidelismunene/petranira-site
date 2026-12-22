@@ -7,6 +7,19 @@ The Instagram password and X client secret appeared in the chat transcript.
 
 ---
 
+## 0. AI model key (do this first - it makes the assistant answer correctly)
+
+1. Get a Gemini key at https://aistudio.google.com/app/apikey (free tier is enough),
+   or an OpenAI key at https://platform.openai.com/api_keys.
+2. Local agent: open `.credentials/env.txt` and add one line:
+   `GEMINI_API_KEY=paste-your-key-here`
+   (`.credentials/` is git-ignored, so the key never reaches GitHub.)
+3. Hosted site chat: add the same key as `GEMINI_API_KEY` (or `OPENAI_API_KEY`) in
+   Cloudflare Pages -> Settings -> Environment variables, then redeploy (see DEPLOY.md step 6).
+4. Test locally: `python ai-agent/agent.py faq "how do I pay my deposit?"`
+
+---
+
 ## 1. Gmail + Google Calendar (ready to authorize)
 
 You uploaded the OAuth client. Run once from this folder:

@@ -1,98 +1,110 @@
 [
  {
-  "name": "2 GG 1 NOTTE EXPERIENCE",
-  "parks": "TSAVO EST",
+  "name": "2-Day Tsavo East Experience (1 night)",
+  "parks": "Tsavo East",
   "price_pp_4": 450.0,
   "price_pp_6": 350.0,
   "price_kid": null,
-  "extras": "40€ p/p Sentrim tari - Manyatta"
+  "extras": "Lodge upgrade: EUR 40 per person (Sentrim / Manyatta)",
+  "image": "assets/img/tsavo-east.jpg"
  },
  {
-  "name": "3 GG 2 NOTTI INSIDE",
-  "parks": "TSAVO E AMBOSELI",
+  "name": "3-Day Inside Safari (2 nights)",
+  "parks": "Tsavo East & Amboseli",
   "price_pp_4": 800.0,
   "price_pp_6": 650.0,
   "price_kid": null,
-  "extras": "8 persone 600€"
+  "extras": "Groups of 8: EUR 600 per person",
+  "image": "assets/img/amboseli.jpg"
  },
  {
-  "name": "3 GG 2 NOTTI NALA",
-  "parks": "TSAVO E TAITA",
+  "name": "3-Day Nala Safari (2 nights)",
+  "parks": "Tsavo East & Taita Hills",
   "price_pp_4": 800.0,
   "price_pp_6": 650.0,
   "price_kid": null,
-  "extras": "100€ p/p Sarova -45€ safari notturno"
+  "extras": "Sarova lodge upgrade EUR 100 pp; night safari EUR 45 pp",
+  "image": "assets/img/taita-hills.jpg"
  },
  {
-  "name": "4GG 3 NOTTI TWIGA",
-  "parks": "TSAVO, TAITA, AMBO",
+  "name": "4-Day Twiga Safari (3 nights)",
+  "parks": "Tsavo East & West, Taita Hills, Amboseli",
   "price_pp_4": 1100.0,
   "price_pp_6": 950.0,
-  "price_kid": "meta prezzo",
-  "extras": "Si può partire da Nairobi e finire a Watamu"
+  "price_kid": "half price",
+  "extras": "Can start in Nairobi and finish at the Watamu coast",
+  "image": "assets/img/tsavo-west.jpg"
  },
  {
-  "name": "4GG 3 NOTTI SIMBA/TIMON",
-  "parks": "TSAVO EST, OVEST AMBOSELI",
+  "name": "4-Day Simba / Timon Safari (3 nights)",
+  "parks": "Tsavo East & West, Amboseli",
   "price_pp_4": 1300.0,
   "price_pp_6": 1100.0,
   "price_kid": null,
-  "extras": null
+  "extras": null,
+  "image": "assets/img/tsavo-east.jpg"
  },
  {
-  "name": "4GG 3 NOTTI TUMBILI ?",
-  "parks": "MASAI MARA, NAKURU",
+  "name": "4-Day Tumbili Safari (3 nights)",
+  "parks": "Masai Mara & Lake Nakuru",
   "price_pp_4": 1400.0,
   "price_pp_6": 1200.0,
   "price_kid": null,
-  "extras": null
+  "extras": null,
+  "image": "assets/img/masai-mara.jpg"
  },
  {
-  "name": "5 GG 4 NOTTI RAFIKI",
-  "parks": "EST, TAITA, OVEST, AMBOSELI",
+  "name": "5-Day Rafiki Safari (4 nights)",
+  "parks": "Tsavo East, Taita Hills, Tsavo West, Amboseli",
   "price_pp_4": 1200.0,
   "price_pp_6": 1000.0,
   "price_kid": null,
-  "extras": "Si può partire da Nairobi e finire a Watamu"
+  "extras": "Can start in Nairobi and finish at the Watamu coast",
+  "image": "assets/img/taita-hills.jpg"
  },
  {
-  "name": "5GG 4 NOTTI MASAI MARA",
-  "parks": "2 NOTTI MASAI MARA, 1 NAKURU, 1 AMBOSELI",
+  "name": "5-Day Masai Mara Safari (4 nights)",
+  "parks": "2 nights Masai Mara, 1 night Lake Nakuru, 1 night Amboseli",
   "price_pp_4": 1600.0,
   "price_pp_6": 1400.0,
   "price_kid": null,
-  "extras": null
+  "extras": null,
+  "image": "assets/img/masai-mara.jpg"
  },
  {
-  "name": "6 GG 5 NOTTI TEMBO",
-  "parks": "MARA, NAKURU, AMBOSELI, TSAVO EST O TAITA",
+  "name": "6-Day Tembo Safari (5 nights)",
+  "parks": "Masai Mara, Lake Nakuru, Amboseli, Tsavo East or Taita Hills",
   "price_pp_4": 1850.0,
   "price_pp_6": 1650.0,
   "price_kid": null,
-  "extras": null
+  "extras": null,
+  "image": "assets/img/amboseli.jpg"
  },
  {
-  "name": "7 GG 6 NOTTI SARABI",
-  "parks": "MARA, NAKURU, AMBOSELI, EST, OVEST",
+  "name": "7-Day Sarabi Safari (6 nights)",
+  "parks": "Masai Mara, Lake Nakuru, Amboseli, Tsavo East & West",
   "price_pp_4": 2100.0,
   "price_pp_6": 1900.0,
   "price_kid": null,
-  "extras": null
+  "extras": null,
+  "image": "assets/img/lake-nakuru.jpg"
  },
  {
-  "name": "8 GG 7 NOTTI MUFASA",
-  "parks": "MARA, NAKURU, AMBOSELI, EST, OVEST, TAITA",
+  "name": "8-Day Mufasa Safari (7 nights)",
+  "parks": "Masai Mara, Lake Nakuru, Amboseli, Tsavo East & West, Taita Hills",
   "price_pp_4": 3100.0,
   "price_pp_6": 2900.0,
   "price_kid": null,
-  "extras": null
+  "extras": null,
+  "image": "assets/img/masai-mara.jpg"
  },
  {
-  "name": "3 GG 2 NOTTI ZAZU",
-  "parks": "MASAI MARA",
+  "name": "3-Day Zazu Masai Mara Safari (2 nights)",
+  "parks": "Masai Mara",
   "price_pp_4": 1100.0,
   "price_pp_6": 900.0,
   "price_kid": null,
-  "extras": null
+  "extras": null,
+  "image": "assets/img/masai-mara.jpg"
  }
 ]

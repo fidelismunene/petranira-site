@@ -8,11 +8,12 @@ Built from the owner's plan document and the Discovery Kenya workbook upload.
   booking form, AI assistant widget, payments, contact and socials.
 - `assets/styles.css`, `assets/app.js` - theme and logic. All content is rendered from JSON,
   so the catalogue changes when the data files change, not the HTML.
-- `data/safaris.json` - 12 safari packages mined from the workbook's Prezzi sheet
-  (name, parks, price per person for groups of 4 and 6, child rate, extras).
-- `data/faq.json` - 93 real reply templates mined from the workbook's Testi sheet
-  (ten years of operator answers). This is the training/grounding corpus for the AI agent
-  and powers the on-site assistant widget today.
+- `data/safaris.json` - 12 safari packages in English (name, parks, price per person
+  for groups of 4 and 6, child rate, extras, photo).
+- `data/faq_en.json` - approved English answer set distilled from ten years of operator
+  replies; powers the assistant's offline fallback and grounds the model.
+- `data/faq.json` - the original operator reply corpus (Italian). Background material for
+  the agent only; the site never shows it to visitors.
 - `data/destinations.json` - Kenyan parks from the workbook plus researched African parks,
   geological sites and mineral belts.
 - `data/minerals.json` - minerals catalogue with indicative EUR/kg prices (marked indicative;
@@ -32,9 +33,19 @@ Open `index.html` through any static server (the JSON fetches need http, not fil
 `python -m http.server 8000` then browse http://localhost:8000.
 
 ## Images
-Placeholders are thematic gradients only. Swap in authentic photos of the actual places
-(open-licensed, e.g. Wikimedia Commons, or owner footage) into `assets/` and reference them
-in the hero and destination cards. No AI-generated imagery, per the owner's instruction.
+Real photos, no AI-generated imagery: every destination, safari package and mineral carries a
+CC-licensed or public-domain photo from Wikimedia Commons, stored in `assets/img/`.
+`assets/img/CREDITS.md` lists each file, its author, licence and source page - keep it updated
+when swapping photos. Owner footage can replace any file of the same name.
+
+## Assistant model
+The chat widget calls `POST /api/chat` (Cloudflare Pages Function in `functions/api/chat.js`),
+which answers with a real model: **Gemini** when `GEMINI_API_KEY` is set, **OpenAI**
+(`gpt-4o-mini`) when only `OPENAI_API_KEY` is set. Both paths are grounded in the site's own
+safari, destination, mineral and FAQ data, and are instructed to answer in English and never
+invent a price. With no key set, the site still answers from `data/faq_en.json`.
+For the local CLI agent, put `GEMINI_API_KEY=` (or `OPENAI_API_KEY=`) on its own line in
+`.credentials/env.txt` - that folder is git-ignored, so the key never reaches GitHub.
 
 ## Still blocked on owner access
 - Social account API access (Instagram/X/TikTok/Facebook) and LinkedIn page creation.
